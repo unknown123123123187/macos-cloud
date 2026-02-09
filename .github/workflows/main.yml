@@ -1,0 +1,15 @@
+name: macOS Cloud
+
+on: [push]
+
+jobs:
+  macos-job:
+    runs-on: macos-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v3
+      - name: Test macOS
+        run: |
+          sw_vers
+          uname -a
+          ls
